@@ -1,0 +1,1 @@
+A banking system simulation whose arrival time is uniformly distributed on (1,8)minutes and random service times are uniformly distributed on (1,6)minutes using java for 100 customers and computes the queue statistics.
